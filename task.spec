@@ -1,11 +1,11 @@
 Name:           task
 Version:        2.1.2
-Release:        2
+Release:        3
 Summary:        A command-line to do list manager
 
 Group:          Office
 License:        GPLv2+
-URL:            https://taskwarrior.org
+URL:            https://taskwarrior.org/
 Source0:        http://taskwarrior.org/download/%{name}-%{version}.tar.gz
 
 buildrequires:  cmake
